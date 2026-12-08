@@ -21,23 +21,20 @@
     Amal Academy Career-Prep Fellow Aug–Oct 2025, selected from
     4,500+ applicants, 150+ hours. CS50 Puzzle Day 2025 Winner
     (NOT CS50x Winner). 50 Days of LeetCode Challenge 2024.
-    15 public repos (16 total — 1 private repo is NOT shown).
+    16 public repos (17 total — 1 private repo is NOT shown).
+    Portfolio: Abidashoukat14/abida-portfolio, live at
+    abida-portfolio-tan.vercel.app (verified live 8 Dec 2026).
     Contribution data: 3 contributions, 7 Dec 2025 – 8 Dec 2026,
     2 active days, longest streak 1 day, busiest day 2 on 31 May 2026.
-    github-readme-stats returned 503 when checked on 8 Dec 2026 —
-    kept in the README as an external outage, to recheck.
-
-  PUBLISH NOTE — preview only, NOT pushed to the profile repo yet.
-  At publish time this file goes to Abidashoukat14/Abidashoukat14
-  as README.md, with the 18 SVGs in assets/ beside it.
   ═══════════════════════════════════════════════════════════════════
 -->
 
-<a href="https://github.com/Abidashoukat14">
+<a href="https://github.com/Abidashoukat14/abida-portfolio">
   <img src="assets/abida-hero-portrait.svg" width="100%" alt="Abida Shoukat — Software Engineer, Full-Stack Developer, AI/ML. Building products, not assignments.">
 </a>
 
 <p align="center">
+  <a href="https://github.com/Abidashoukat14/abida-portfolio"><img src="https://img.shields.io/badge/Portfolio-abida--portfolio-D4A017?style=for-the-badge&labelColor=0B0F1A&logoColor=FFF8E1&logo=github" alt="Portfolio website repository"></a>
   <a href="https://www.linkedin.com/in/abida-shoukat"><img src="https://img.shields.io/badge/LinkedIn-abida--shoukat-D4A017?style=for-the-badge&labelColor=0B0F1A&logoColor=FFF8E1&logo=linkedin" alt="LinkedIn profile"></a>
   <a href="mailto:abidashoukat14@gmail.com"><img src="https://img.shields.io/badge/Email-abidashoukat14@gmail.com-D4A017?style=for-the-badge&labelColor=0B0F1A&logoColor=FFF8E1&logo=gmail" alt="Email abidashoukat14@gmail.com"></a>
   <a href="https://github.com/Abidashoukat14"><img src="https://img.shields.io/badge/GitHub-Abidashoukat14-D4A017?style=for-the-badge&labelColor=0B0F1A&logoColor=FFF8E1&logo=github" alt="GitHub profile"></a>
@@ -47,7 +44,7 @@
 <img src="assets/about-intro.svg" width="100%" alt="About: Abida Shoukat, Software Engineer and Full-Stack Developer. B.Sc. Software Engineering at the University of Agriculture Faisalabad, CGPA 3.2. Python Instructor at iCodeGuru and CodeBettle, Amal Academy Fellow. Shipped planAVacation, MedicalCare-App, AI-Quiz-Generator and Mental Health Dashboard. Primary language Python; AI/ML in Python; drawn to full-stack development and teaching.">
 
 <img src="assets/title-recognition.svg" width="100%" alt="02 Recognition — Proof, on the record.">
-<img src="assets/achievement-motif-v2.svg" width="100%" alt="Amal Fellowship — selected from 4,500+ applicants, Aug–Oct 2025. CS50 Puzzle Day 2025 Winner, Harvard University. Academics 3.2 CGPA; Python Instructor at iCodeGuru and CodeBettle; 50 Days of LeetCode Challenge 2024.">
+<img src="assets/achievement-motif-v2.svg" width="100%" alt="Amal Fellowship — selected from 4,500+ applicants, Aug–Oct 2025, 150+ hours. Harvard University — CS50 Puzzle Day Winner 2025. Academics 3.2 CGPA; Python Instructor at iCodeGuru and CodeBettle; 50 Days of LeetCode Challenge 2024.">
 
 <img src="assets/title-work.svg" width="100%" alt="03 Selected work — Products, not assignments.">
 
@@ -72,6 +69,7 @@
 </p>
 
 > **More projects — all from her GitHub:**
+> - [abida-portfolio](https://github.com/Abidashoukat14/abida-portfolio) — her portfolio website, live at [abida-portfolio-tan.vercel.app](https://abida-portfolio-tan.vercel.app). *Static site, Midnight Gold.*
 > - [AI-Melody-Maker](https://github.com/Abidashoukat14/AI-Melody-Maker) — a web app that lets anyone create songs using AI. *AI, Streamlit — Execute: AI Genesis Hackathon.*
 > - [Hospital-Management-Website](https://github.com/Abidashoukat14/Hospital-Management-Website) — doctor access, appointment booking and emergency treatment services. *HTML, CSS, Bootstrap, PHP, MySQL.*
 > - [ATM-Management](https://github.com/Abidashoukat14/ATM-Management) — ATM simulation with login, balance inquiry, transactions and admin controls. *Visual Programming, Semester 4.*
@@ -102,8 +100,10 @@
 - **Career-Prep Fellow — Amal Academy (Stanford University-funded), Aug–Oct 2025** — selected from 4,500+ applicants; 150+ structured hours in leadership, problem-solving and business communication.
 - **Webinar Presenter** — CALICO Competitions (student guide), Stanford Code in Place (Section Leader Guide), CS50 Puzzle Day, and a webinar on Loop in Python.
 
+
 <img src="assets/title-certifications.svg" width="100%" alt="06 Certifications — Credentials, verified.">
-<img src="assets/certifications.svg" width="100%" alt="Certifications: CS50 Puzzle Day Certificate of Completion; Generative AI Course Certificate, PakAngels 2024; AI and Machine Learning: Mathematical Approach, YPDC UAF Club 2024; Python Course Completion, CodeBettle 2024; Amal Academy Graduation Certificate 2025.">
+<a href="https://github.com/Abidashoukat14/abida-portfolio"><img src="assets/certifications.svg" width="100%" alt="Certifications: CS50 Puzzle Day Certificate of Completion; Generative AI Course Certificate, PakAngels 2024; AI and Machine Learning: Mathematical Approach, YPDC UAF Club 2024; Python Course Completion, CodeBettle 2024; Amal Academy Graduation Certificate 2025."></a>
+
 
 <img src="assets/title-connect.svg" width="100%" alt="07 Connect — Let's build something worth explaining.">
 
@@ -111,6 +111,7 @@
   <a href="mailto:abidashoukat14@gmail.com"><img src="https://img.shields.io/badge/Email-abidashoukat14@gmail.com-D4A017?style=for-the-badge&labelColor=0B0F1A&logoColor=FFF8E1&logo=gmail" alt="Email abidashoukat14@gmail.com"></a>
   <a href="https://www.linkedin.com/in/abida-shoukat"><img src="https://img.shields.io/badge/LinkedIn-abida--shoukat-D4A017?style=for-the-badge&labelColor=0B0F1A&logoColor=FFF8E1&logo=linkedin" alt="LinkedIn profile"></a>
   <a href="https://github.com/Abidashoukat14"><img src="https://img.shields.io/badge/GitHub-Abidashoukat14-D4A017?style=for-the-badge&labelColor=0B0F1A&logoColor=FFF8E1&logo=github" alt="GitHub profile"></a>
+  <a href="https://github.com/Abidashoukat14/abida-portfolio"><img src="https://img.shields.io/badge/Portfolio-abida--portfolio-D4A017?style=for-the-badge&labelColor=0B0F1A&logoColor=FFF8E1&logo=github" alt="Portfolio website repository"></a>
 </p>
 
 <p align="center">
@@ -121,7 +122,7 @@
 
 <p align="center">Python Instructor @ iCodeGuru &amp; CodeBettle · Amal Fellow · CS50 Puzzle Day 2025 Winner</p>
 
-<a href="https://github.com/Abidashoukat14">
+<a href="https://github.com/Abidashoukat14/abida-portfolio">
   <img src="assets/footer-signature-v2.svg" width="100%" alt="Abida — Building products, not assignments.">
 </a>
 
