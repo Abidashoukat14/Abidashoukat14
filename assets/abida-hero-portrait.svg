@@ -67,17 +67,17 @@
 <text class="mono" x="60" y="72" font-size="12" letter-spacing="3" fill="#D4A017">~/abida $ build --intelligent</text>
 </g>
 <g class="in d2">
-<text class="serif" x="58" y="168" font-size="72" font-weight="300" letter-spacing="-1" fill="url(#h-name)" textLength="560" lengthAdjust="spacingAndGlyphs">Abida</text>
-<text class="serif" x="58" y="248" font-size="72" font-weight="300" font-style="italic" letter-spacing="-1" fill="url(#h-name)" textLength="560" lengthAdjust="spacingAndGlyphs">Shoukat.</text>
+<text class="serif" x="58" y="158" font-size="58" font-weight="300" letter-spacing="-1" fill="url(#h-name)" textLength="460" lengthAdjust="spacingAndGlyphs">Abida</text>
+<text class="serif" x="58" y="228" font-size="58" font-weight="300" font-style="italic" letter-spacing="-1" fill="url(#h-name)" textLength="460" lengthAdjust="spacingAndGlyphs">Shoukat.</text>
 </g>
 <g class="in d3">
-<text class="sans" x="60" y="292" font-size="17" fill="#FFF8E1">Software Engineer · Full-Stack Developer · AI / ML</text>
-<text class="serif" x="60" y="330" font-size="22" font-style="italic" fill="#F0D060">Building products, not assignments.</text>
+<text class="sans" x="60" y="272" font-size="17" fill="#FFF8E1">Software Engineer · Full-Stack Developer · AI / ML</text>
+<text class="serif" x="60" y="308" font-size="22" font-style="italic" fill="#F0D060">Building products, not assignments.</text>
 </g>
-<g class="in d4"><path d="M60 352 H620" stroke="url(#h-rule)" stroke-width="1"/></g>
+<g class="in d4"><path d="M60 330 H620" stroke="url(#h-rule)" stroke-width="1"/></g>
 <g class="in d5">
-<text class="mono" x="60" y="392" font-size="12" letter-spacing="1.5" fill="#A8A08A">B.Sc. SOFTWARE ENGINEERING · UAF · CGPA 3.2 / 4</text>
-<text class="mono" x="60" y="418" font-size="12" letter-spacing="1.5" fill="#A8A08A">AMAL FELLOW · SELECTED FROM 4,500+ APPLICANTS</text>
-<text class="mono" x="60" y="444" font-size="12" letter-spacing="1.5" fill="#F0D060">CS50 PUZZLE DAY 2025 WINNER · HARVARD</text>
+<text class="mono" x="60" y="368" font-size="12" letter-spacing="1.5" fill="#A8A08A">B.Sc. SOFTWARE ENGINEERING · UAF · CGPA 3.2 / 4</text>
+<text class="mono" x="60" y="394" font-size="12" letter-spacing="1.5" fill="#A8A08A">AMAL FELLOW · SELECTED FROM 4,500+ APPLICANTS</text>
+<text class="mono" x="60" y="420" font-size="12" letter-spacing="1.5" fill="#F0D060">CS50 PUZZLE DAY 2025 WINNER · HARVARD</text>
 </g>
 </g></svg>
