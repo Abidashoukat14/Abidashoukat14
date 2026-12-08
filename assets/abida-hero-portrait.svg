@@ -29,6 +29,23 @@
 <stop offset="0" stop-color="#F0D060"/><stop offset=".5" stop-color="#8C6D1F"/><stop offset="1" stop-color="#F5C518"/>
 </linearGradient>
 <clipPath id="h-clip"><rect width="1200" height="480" rx="20"/></clipPath>
+<linearGradient id="h-scan" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#F0D060" stop-opacity="0"/><stop offset=".5" stop-color="#F0D060" stop-opacity=".07"/><stop offset="1" stop-color="#F0D060" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="h-orbit" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#F0D060" stop-opacity=".6"/><stop offset="1" stop-color="#8C6D1F" stop-opacity=".05"/>
+</linearGradient>
+<radialGradient id="h-grid-fade" cx="68%" cy="45%" r="55%">
+<stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/>
+</radialGradient>
+<mask id="h-grid-mask"><rect width="1200" height="480" fill="url(#h-grid-fade)"/></mask>
+<filter id="h-glow" x="-20%" y="-200%" width="140%" height="500%">
+<feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="h-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+<linearGradient id="h-grade" x1="0" y1="0" x2="0" y2="1">
+<stop offset=".55" stop-color="#1A1405" stop-opacity="0"/><stop offset=".85" stop-color="#1A1405" stop-opacity=".45"/><stop offset="1" stop-color="#1A1405" stop-opacity=".65"/>
+</linearGradient>
 </defs><style>
 
 .serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
@@ -45,10 +62,11 @@
 
 </style><g clip-path="url(#h-clip)">
 <rect width="1200" height="480" fill="url(#h-bg)"/>
-<ellipse cx="900" cy="140" rx="420" ry="300" fill="url(#h-la)"/>
-<ellipse cx="180" cy="460" rx="360" ry="220" fill="url(#h-lb)"/>
+<ellipse cx="900" cy="140" rx="420" ry="300" fill="url(#h-la)"><animateTransform attributeName="transform" type="translate" values="0 0; -60 30; 0 0" dur="22s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="180" cy="460" rx="360" ry="220" fill="url(#h-lb)"><animateTransform attributeName="transform" type="translate" values="0 0; 70 -25; 0 0" dur="28s" repeatCount="indefinite"/></ellipse>
 <rect width="1200" height="480" fill="url(#h-grid)"/>
-<g transform="translate(965 232)" class="in d3">
+<rect x="0" y="-60" width="1200" height="60" fill="url(#h-scan)"><animate attributeName="y" values="-60;480;-60" dur="9s" repeatCount="indefinite"/></rect>
+<g transform="translate(965 232)" class="in d3"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="90s" repeatCount="indefinite" additive="sum"/>
 <circle r="212" fill="none" stroke="#D4A017" stroke-opacity=".1" stroke-dasharray="1 10"/>
 <circle r="190" fill="none" stroke="#F0D060" stroke-opacity=".35" stroke-width="1"/>
 <circle r="160" fill="none" stroke="#D4A017" stroke-opacity=".16" stroke-dasharray="2 7"/>
@@ -64,20 +82,29 @@
 <path d="M835 392 V202 A130 130 0 0 1 1095 202 V392 Z" fill="none" stroke="url(#h-frame)" stroke-width="2"/>
 </g>
 <g class="in d1">
-<text class="mono" x="60" y="72" font-size="12" letter-spacing="3" fill="#D4A017">~/abida $ build --intelligent</text>
+<text class="mono" x="60" y="72" font-size="12" letter-spacing="3" fill="#D4A017">~/abida $ build --intelligent</text><rect x="372" y="60" width="8" height="14" fill="#F0D060"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1.1s" repeatCount="indefinite"/></rect>
 </g>
 <g class="in d2">
 <text class="serif" x="58" y="158" font-size="58" font-weight="300" letter-spacing="-1" fill="url(#h-name)" textLength="460" lengthAdjust="spacingAndGlyphs">Abida</text>
 <text class="serif" x="58" y="228" font-size="58" font-weight="300" font-style="italic" letter-spacing="-1" fill="url(#h-name)" textLength="460" lengthAdjust="spacingAndGlyphs">Shoukat.</text>
+<g class="in d3" pointer-events="none"><text class="serif" x="58" y="158" font-size="58" font-weight="300" letter-spacing="-1" fill="url(#h-sheen)" textLength="460" lengthAdjust="spacingAndGlyphs">Abida</text><text class="serif" x="58" y="228" font-size="58" font-weight="300" font-style="italic" letter-spacing="-1" fill="url(#h-sheen)" textLength="460" lengthAdjust="spacingAndGlyphs">Shoukat.</text></g>
 </g>
 <g class="in d3">
 <text class="sans" x="60" y="272" font-size="17" fill="#FFF8E1">Software Engineer · Full-Stack Developer · AI / ML</text>
 <text class="serif" x="60" y="308" font-size="22" font-style="italic" fill="#F0D060">Building products, not assignments.</text>
 </g>
-<g class="in d4"><path d="M60 330 H620" stroke="url(#h-rule)" stroke-width="1"/></g>
+<g class="in d4"><path d="M60 330 H620" stroke="url(#h-rule)" stroke-width="1" filter="url(#h-glow)"/><circle r="3" fill="#FFF8E1" filter="url(#h-glow)"><animateMotion dur="5s" repeatCount="indefinite" begin="4.4s" path="M60 330 H620" calcMode="spline" keyPoints="0;1" keyTimes="0;1" keySplines=".45 0 .55 1"/><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="340" cy="330" r="3" fill="#FFF8E1"><animate attributeName="r" values="3;5;3" dur="3.2s" repeatCount="indefinite"/></circle></g>
 <g class="in d5">
 <text class="mono" x="60" y="368" font-size="12" letter-spacing="1.5" fill="#A8A08A">B.Sc. SOFTWARE ENGINEERING · UAF · CGPA 3.2 / 4</text>
 <text class="mono" x="60" y="394" font-size="12" letter-spacing="1.5" fill="#A8A08A">AMAL FELLOW · SELECTED FROM 4,500+ APPLICANTS</text>
 <text class="mono" x="60" y="420" font-size="12" letter-spacing="1.5" fill="#F0D060">CS50 PUZZLE DAY 2025 WINNER · HARVARD</text>
+</g>
+<g fill="#F0D060">
+<circle cx="560" cy="120" r="1.4"><animate attributeName="opacity" values="0;.9;0" dur="4.2s" repeatCount="indefinite"/><animate attributeName="cy" values="120;96" dur="4.2s" repeatCount="indefinite"/></circle>
+<circle cx="700" cy="70" r="1.1"><animate attributeName="opacity" values="0;.8;0" dur="5.6s" begin="1s" repeatCount="indefinite"/><animate attributeName="cy" values="70;48" dur="5.6s" begin="1s" repeatCount="indefinite"/></circle>
+<circle cx="1120" cy="380" r="1.6"><animate attributeName="opacity" values="0;.9;0" dur="4.8s" begin="2s" repeatCount="indefinite"/><animate attributeName="cy" values="380;352" dur="4.8s" begin="2s" repeatCount="indefinite"/></circle>
+<circle cx="760" cy="420" r="1.2"><animate attributeName="opacity" values="0;.7;0" dur="6s" begin=".5s" repeatCount="indefinite"/><animate attributeName="cy" values="420;396" dur="6s" begin=".5s" repeatCount="indefinite"/></circle>
+<circle cx="1060" cy="60" r="1.3"><animate attributeName="opacity" values="0;.85;0" dur="5s" begin="3s" repeatCount="indefinite"/><animate attributeName="cy" values="60;40" dur="5s" begin="3s" repeatCount="indefinite"/></circle>
+<circle cx="640" cy="250" r="1"><animate attributeName="opacity" values="0;.7;0" dur="4.4s" begin="2.5s" repeatCount="indefinite"/><animate attributeName="cy" values="250;226" dur="4.4s" begin="2.5s" repeatCount="indefinite"/></circle>
 </g>
 </g></svg>
